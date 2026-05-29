@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "functions": {
+    "api/analyze-math.ts": {
+      "maxDuration": 60
+    },
+    "api/analyze-math.js": {
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/analyze-math",
+      "destination": "/api/analyze-math"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "/api"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
